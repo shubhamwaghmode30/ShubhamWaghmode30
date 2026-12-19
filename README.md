@@ -53,7 +53,7 @@ An 11-page React dashboard that brings dispatch, driver safety and maintenance i
 ### **2. 🔒 AlgoTrade.AI - Explainable Stock Forecasting** *(private repository)*
 Multimodal neuro-symbolic market forecasting system integrating a hybrid LSTM-Transformer and Explainable AI (XAI) glass-box trade narratives.
  
-**Status:** Source code is private.
+**Status:** Source code is private.  
 **Tech Stack:** Python, LSTM-Transformer, Explainable AI, React, Tailwind CSS
  
 ---
